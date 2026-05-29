@@ -1,0 +1,6 @@
+{
+  "name": "KOBIS Daily Box Office",
+  "description": "KOBIS OpenAPI를 활용하여 어제 날짜 포함 과거의 일일 박스오피스 목록과 상세 편당 영화 정보를 제공하는 깔끔하고 직관적인 풀스택 대시보드 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
